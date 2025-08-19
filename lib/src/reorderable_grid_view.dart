@@ -614,6 +614,7 @@ class ReorderableGridViewState extends State<ReorderableGridView> {
         final double elevation = lerpDouble(0, 6, animValue)!;
         return Material(
           elevation: elevation,
+          type: MaterialType.transparency,
           child: child,
         );
       },
